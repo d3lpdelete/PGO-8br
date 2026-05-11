@@ -6,7 +6,7 @@ public abstract class ShipmentOrder implements SummaryPrintable{
     private boolean insured;
     private double lastCalculatedPrice;
 
-    public ShipmentOrder(String orderNumber, String customerName, double distanceKm, double baseFee, boolean insured, double lastCalculatedPrice){
+    public ShipmentOrder(String orderNumber, String customerName, double distanceKm, double baseFee, boolean insured){
         this.orderNumber = orderNumber;
         this.customerName = customerName;
         this.distanceKm = distanceKm;
