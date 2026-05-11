@@ -1,25 +1,25 @@
 public abstract class ShipmentOrder implements SummaryPrintable{
-    private int orderNumber;
+    private String orderNumber;
     private String customerName;
     private double distanceKm;
     private double baseFee;
     private boolean insured;
     private double lastCalculatedPrice;
 
-    public ShipmentOrder(int orderNumber, String customerName, double distanceKm, double baseFee, boolean insured, double lastCalculatedPrice){
+    public ShipmentOrder(String orderNumber, String customerName, double distanceKm, double baseFee, boolean insured, double lastCalculatedPrice){
         this.orderNumber = orderNumber;
         this.customerName = customerName;
         this.distanceKm = distanceKm;
         this.baseFee = baseFee;
         this.insured = insured;
-        this.lastCalculatedPrice = lastCalculatedPrice;
+        this.lastCalculatedPrice = 0.0;
     }
 
-    public int getOrderNumber() {
+    public String getOrderNumber() {
         return orderNumber;
     }
 
-    public void setOrderNumber(int orderNumber) {
+    public void setOrderNumber(String orderNumber) {
         this.orderNumber = orderNumber;
     }
 
